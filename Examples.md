@@ -23,4 +23,4 @@ Hello and welcome to our weekly podcast.
 
 2
 00:00:04,500 --> 00:00:10,000
-In this episode, we discuss technical writing best practices.
+In this episode we will talk about Eleven Labs Scribe V1 new features.
