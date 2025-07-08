@@ -1,7 +1,13 @@
-# MP3 to SRT Transcription Tool
+# scribeV1-transcriptions Wiki
 
-Welcome to the **MP3 to SRT Transcription Tool** wiki!  
-This project provides a Python-based automated workflow for transcribing audio (.mp3 files) into subtitles (.srt files) using the **ElevenLabs Speech-to-Text API**.
+Welcome to the **scribeV1-transcriptions** Wiki! This resource contains detailed guides, API references, and troubleshooting tips for the ElevenLabs-based transcription script.
+
+**Quick Links:**
+- [Getting Started](Getting-Started)
+- [Reference](Reference)
+- [Examples](Examples)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
 
 ## Key Features
 - Automated transcription from MP3 to SRT format.
@@ -9,5 +15,4 @@ This project provides a Python-based automated workflow for transcribing audio (
 - Speaker diarization support.
 - JSON intermediate storage for flexible post-processing.
 
-Explore the sidebar to navigate through installation, configuration, and usage instructions.
 
